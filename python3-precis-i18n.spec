@@ -4,12 +4,12 @@
 %define		module	precis_i18n
 Summary:	Internationalized Usernames and Passwords
 Name:		python3-precis-i18n
-Version:	1.1.1
+Version:	1.1.2
 Release:	1
 License:	MIT
 Group:		Libraries/Python
 Source0:	https://pypi.debian.net/precis-i18n/precis_i18n-%{version}.tar.gz
-# Source0-md5:	64de7da414c73a34dd9b38e6d7c6d67c
+# Source0-md5:	ac91c7fc12abc17547c2d52b5afa09f7
 URL:		https://pypi.org/project/precis-i18n/
 BuildRequires:	python3-modules >= 1:3.2
 BuildRequires:	python3-setuptools
